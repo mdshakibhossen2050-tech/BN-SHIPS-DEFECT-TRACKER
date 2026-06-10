@@ -1,0 +1,6 @@
+{
+  "name": "Naval Ship Defect Tracker",
+  "description": "A full-stack tracking application for naval ship engine defects for the Bangladesh Navy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

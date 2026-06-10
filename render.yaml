@@ -1,0 +1,23 @@
+# Render Blueprint Specification
+# To deploy automatically with this file: https://render.com/docs/blueprints
+services:
+  - type: web
+    name: bangladesh-navy-defect-tracker
+    runtime: node
+    plan: free # Can be 'free' or 'starter' or any instance type
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000 # Render's standard web port, can be customized or dynamic
+      - key: DB_DIR
+        value: ./data # For high-quality production, you can mount a persistent disk here
+    
+    # Optional persistent disk support (Recommended for Render premium or stable storage)
+    # Uncomment and configure the lines below if you wish to mount a persistent disk:
+    # disk:
+    #   name: defect-tracker-db
+    #   mountPath: /opt/render/project/src/data
+    #   sizeGB: 1
